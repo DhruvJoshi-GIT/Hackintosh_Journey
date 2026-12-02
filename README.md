@@ -17,9 +17,10 @@ Two attempts at running macOS on an AMD Ryzen gaming laptop, the working boot fo
 | Windows drive | Samsung PM991 NVMe | Hidden from macOS on purpose |
 | Ethernet | Realtek RTL8168 | Works |
 | Wi-Fi / Bluetooth | Qualcomm Atheros QCA61x4A | No macOS driver exists |
-| Audio | Realtek ALC257 | Configured (layout 11); not individually checked |
-| Trackpad | ELAN06FA over I2C | Driver configured; not individually checked |
+| Audio | Realtek ALC257 | Works: speakers and the built-in microphone (AppleALC, layout 11) |
+| Trackpad | ELAN06FA over I2C | Works well (VoodooI2C in polling mode). Tap to click is off by default; turn it on in System Settings → Trackpad |
 | Keyboard | PS/2 | Works |
+| Battery | Lenovo L19D3PF4 | Percentage and charging status work (SMCBatteryManager + ECEnabler). Battery life is short, as it is in Windows on this worn battery |
 | Firmware | BIOS FCCN21WW | No Above 4G, CSM, Fast Boot or UMA options |
 
 ## Attempt 1 — September 2026, macOS Tahoe (failed)
@@ -67,6 +68,7 @@ Two wrong guesses along the way, for the record: the graphics driver was blamed 
 - macOS Sequoia installed on the internal drive and booted **without the USB stick**.
 - **iMessage, FaceTime and the App Store**, with a generated serial that Apple's coverage page reports as invalid.
 - Ethernet, keyboard and USB ports.
+- The trackpad, speakers, built-in microphone and battery status.
 - Windows untouched on the other drive, still the default boot.
 
 ### What did not work
