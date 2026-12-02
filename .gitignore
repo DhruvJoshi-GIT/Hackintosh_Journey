@@ -1,0 +1,6 @@
+EFI/OC/Kexts/NootedRed.kext/
+EFI/OC/Kexts/ForgedInvariant.kext/
+EFI/OC/Drivers/HfsPlus.efi
+com.apple.recovery.boot/
+smbios*.txt
+*.bak
